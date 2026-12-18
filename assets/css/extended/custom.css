@@ -957,8 +957,9 @@ ul.tags li a:hover { color: var(--theme); background: var(--accent); border-colo
     z-index: -1;
     pointer-events: none;
     background:
-        radial-gradient(circle, rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 28px 28px,
-        radial-gradient(ellipse 900px 500px at 50% 0%, rgba(45, 173, 240, .12), transparent 70%),
+        linear-gradient(rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 40px 40px,
+        linear-gradient(90deg, rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 40px 40px,
+        radial-gradient(ellipse 900px 500px at 50% 0%, rgba(45, 173, 240, .14), transparent 70%),
         #09080f;
 }
 
