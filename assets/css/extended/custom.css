@@ -956,7 +956,10 @@ ul.tags li a:hover { color: var(--theme); background: var(--accent); border-colo
     height: 640px;
     z-index: -1;
     pointer-events: none;
-    background: #09080f url("/images/hero-cover.png") center 38% / cover no-repeat;
+    background:
+        radial-gradient(circle, rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 28px 28px,
+        radial-gradient(ellipse 900px 500px at 50% 0%, rgba(45, 173, 240, .12), transparent 70%),
+        #09080f;
 }
 
 .page-topbg::after {
